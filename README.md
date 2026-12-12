@@ -19,7 +19,9 @@ This is a starter/demo application, not a complete clinical or accounting system
 
 ## Contributors
 
-- [mohItD4hiya](https://github.com/mohItD4hiya)
+- [Mohit Dahiya](https://github.com/mohItD4hiya)
+- [Vansh Suryan](https://github.com/Vanshsuryan)
+- Kshitiz Sharma
 
 ## Technology
 
